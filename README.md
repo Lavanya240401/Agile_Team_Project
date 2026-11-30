@@ -14,7 +14,7 @@ Student Task Manager
 # Project Domain 
 Web Application 
 
-## Tean Members 
+## Team Members 
 Individual Project: Lavanya
 
 ## Tools Used 
